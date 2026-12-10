@@ -1,17 +1,17 @@
-import type { NavLink } from '../data/content'
+import type { LinkGroup } from "../types.ts";
 
 interface FooterProps {
-  brandName: string
-  tagline: string
-  links: NavLink[]
+  brandName: string;
+  tagline: string;
+  linkGroups: LinkGroup[];
 }
 
-// The current year, worked out once when the file loads
-const currentYear = new Date().getFullYear()
+// Calculated once, outside the component (calling Date inside a component is "impure")
+const currentYear = new Date().getFullYear();
 
-function Footer({ brandName, tagline, links }: FooterProps) {
+function Footer({ brandName, tagline, linkGroups }: FooterProps) {
   return (
-    <footer className="footer" id="contact">
+    <footer className="footer">
       <div className="container footer-inner">
         <div className="footer-brand">
           <p className="brand">
@@ -21,23 +21,28 @@ function Footer({ brandName, tagline, links }: FooterProps) {
           <p>{tagline}</p>
         </div>
 
-        <nav aria-label="Footer navigation">
-          <ul className="footer-links">
-            {links.map((link) => (
-              <li key={link.href}>
-                <a href={link.href}>{link.label}</a>
-              </li>
-            ))}
-          </ul>
-        </nav>
+        {linkGroups.map((group) => (
+          <nav key={group.id} aria-label={group.title}>
+            <h3>{group.title}</h3>
+            <ul>
+              {group.links.map((link) => (
+                <li key={link.id}>
+                  <a href={link.href}>{link.label}</a>
+                </li>
+              ))}
+            </ul>
+          </nav>
+        ))}
       </div>
 
-      <p className="copyright">
-        {/* A JavaScript variable shown inside JSX with curly braces */}
-        © {currentYear} {brandName}. A fictional product made for practice.
-      </p>
+      <div className="container footer-bottom">
+        <p>
+          &copy; {currentYear} {brandName}. All rights reserved.
+        </p>
+        <p>{brandName} is a fictional product made for a learning project.</p>
+      </div>
     </footer>
-  )
+  );
 }
 
-export default Footer
+export default Footer;

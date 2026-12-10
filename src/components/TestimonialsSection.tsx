@@ -1,33 +1,33 @@
-import TestimonialCard from './TestimonialCard'
-import type { Testimonial } from '../data/content'
+import type { Testimonial } from "../types.ts";
+import TestimonialCard from "./TestimonialCard.tsx";
 
 interface TestimonialsSectionProps {
-  testimonials: Testimonial[]
+  title: string;
+  testimonials: Testimonial[];
 }
 
-function TestimonialsSection({ testimonials }: TestimonialsSectionProps) {
+function TestimonialsSection({ title, testimonials }: TestimonialsSectionProps) {
   return (
-    <section className="section section-light" id="testimonials">
+    <section className="section" id="testimonials">
       <div className="container">
         <div className="section-heading">
-          <p className="eyebrow">Testimonials</p>
-          <h2>Loved by teams of every size</h2>
-          <p>Here is what people say after their first month with Orbitly.</p>
+          <h2>{title}</h2>
         </div>
 
-        <div className="card-grid">
+        <div className="grid testimonial-grid">
           {testimonials.map((testimonial) => (
             <TestimonialCard
               key={testimonial.id}
               name={testimonial.name}
               designation={testimonial.designation}
-              description={testimonial.description}
+              company={testimonial.company}
+              quote={testimonial.quote}
             />
           ))}
         </div>
       </div>
     </section>
-  )
+  );
 }
 
-export default TestimonialsSection
+export default TestimonialsSection;

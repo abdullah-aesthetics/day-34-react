@@ -1,23 +1,22 @@
 interface CallToActionProps {
-  heading: string
-  text: string
-  buttonLabel: string
+  title: string;
+  description: string;
+  buttonLabel: string;
+  onButtonClick: () => void;
 }
 
-function CallToAction({ heading, text, buttonLabel }: CallToActionProps) {
+function CallToAction({ title, description, buttonLabel, onButtonClick }: CallToActionProps) {
   return (
-    <section className="section" id="get-started">
-      <div className="container">
-        <div className="cta">
-          <h2>{heading}</h2>
-          <p>{text}</p>
-          <a className="button button-light" href="#top">
-            {buttonLabel}
-          </a>
-        </div>
+    <section className="cta" id="cta">
+      <div className="container cta-inner">
+        <h2>{title}</h2>
+        <p>{description}</p>
+        <button className="btn btn-dark" type="button" onClick={onButtonClick}>
+          {buttonLabel}
+        </button>
       </div>
     </section>
-  )
+  );
 }
 
-export default CallToAction
+export default CallToAction;

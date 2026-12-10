@@ -1,34 +1,37 @@
 interface TestimonialCardProps {
-  name: string
-  designation: string
-  description: string
+  name: string;
+  designation: string;
+  company: string;
+  quote: string;
 }
 
-// "Amina Rahman" becomes "AR"
+// "Amna Raza" -> "AR"
 function getInitials(name: string): string {
   return name
-    .split(' ')
-    .map((word) => word.charAt(0))
-    .join('')
-    .toUpperCase()
+    .split(" ")
+    .map((part) => part[0])
+    .slice(0, 2)
+    .join("")
+    .toUpperCase();
 }
 
-function TestimonialCard({ name, designation, description }: TestimonialCardProps) {
+function TestimonialCard({ name, designation, company, quote }: TestimonialCardProps) {
   return (
-    <figure className="testimonial-card">
-      <blockquote>“{description}”</blockquote>
-
+    <figure className="testimonial">
+      <blockquote>{quote}</blockquote>
       <figcaption>
         <span className="avatar" aria-hidden="true">
           {getInitials(name)}
         </span>
         <span>
           <strong>{name}</strong>
-          <small>{designation}</small>
+          <span className="testimonial-role">
+            {designation}, {company}
+          </span>
         </span>
       </figcaption>
     </figure>
-  )
+  );
 }
 
-export default TestimonialCard
+export default TestimonialCard;

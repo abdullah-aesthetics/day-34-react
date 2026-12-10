@@ -1,20 +1,15 @@
 interface StatisticCardProps {
-  value: number // a number prop
-  suffix: string
-  label: string
+  value: string;
+  label: string;
 }
 
-function StatisticCard({ value, suffix, label }: StatisticCardProps) {
+function StatisticCard({ value, label }: StatisticCardProps) {
   return (
-    <div className="statistic-card">
-      <p className="statistic-value">
-        {/* toLocaleString() adds the comma: 12000 becomes 12,000 */}
-        {value.toLocaleString()}
-        {suffix}
-      </p>
-      <p className="statistic-label">{label}</p>
+    <div className="stat">
+      <p className="stat-value">{value}</p>
+      <p className="stat-label">{label}</p>
     </div>
-  )
+  );
 }
 
-export default StatisticCard
+export default StatisticCard;

@@ -1,55 +1,33 @@
-# Orbitly - Digital Product Landing Page
+# Beacon landing page (Day 34 + Day 35)
 
-A multi-section landing page for a fictional workspace platform, built with React, TypeScript and Vite.
-It was made to practise React components, props, TypeScript interfaces and rendering lists with `.map()`.
+A landing page for a fictional product, built with React, TypeScript and Vite (react-ts template).
+Day 35 made it interactive with React state.
 
-## Sections
-
-- Navbar (brand, links, call-to-action button)
-- Hero (heading, description, two buttons, product illustration)
-- Features (six cards from one reusable component)
-- Statistics (four reusable statistic cards)
-- Testimonials (three cards rendered from an array)
-- Call to action
-- Footer
-
-## Technologies
-
-- React 19
-- TypeScript
-- Vite
-- Plain CSS (no CSS framework)
-
-## How to run
-
+## Run it
 ```
 npm install
-npm run dev
+npm run dev      # start the dev server
+npm run build    # type-check with tsc, then build with Vite
+npm run lint     # check the code with oxlint
 ```
 
-Then open the address shown in the terminal (usually http://localhost:5173).
+## Interactive features (Day 35)
+- Mobile navigation menu (open/close button, closes when a link is clicked or Escape is pressed)
+- FAQ accordion (one answer open at a time, animated with CSS)
+- Feature category filters + search, with an empty state
+- Contact form with controlled inputs and validation
+- Call-to-action buttons that open a free trial window (modal)
 
-To check that the project builds without errors:
-
-```
-npm run build
-```
-
-## Project structure
-
+## Structure
 ```
 src/
-  components/   one file per component (Navbar, HeroSection, FeatureCard, ...)
-  data/
-    content.ts  all text and numbers, plus the TypeScript interfaces for them
-  App.tsx       puts the components together and passes them their data
-  App.css       styles for the page
-  index.css     colour variables and base styles
-  main.tsx      starts the app
+  components/    one file per component
+  data/          content.ts (page text and lists), faqs.ts (FAQ questions)
+  utils/         validation.ts (email and contact form checks)
+  examples/      JsxExamples.tsx (Day 34) and StateExamples.tsx (Day 35 practice, not used by the page)
+  types.ts       shared interfaces and types
+  App.tsx        assembles the page and owns the state shared by several components
+  App.css        styles for the components
+  index.css      global styles
+  main.tsx       entry point
 ```
-
-## How the data flows
-
-`content.ts` holds the data. `App.tsx` imports it and passes it to the components as props.
-Section components such as `FeaturesSection` use `.map()` to create one card component for each item,
-with a unique `key` for every card.

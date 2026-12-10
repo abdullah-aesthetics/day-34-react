@@ -1,25 +1,25 @@
-import StatisticCard from './StatisticCard'
-import type { Statistic } from '../data/content'
+import type { Statistic } from "../types.ts";
+import StatisticCard from "./StatisticCard.tsx";
 
 interface StatisticsSectionProps {
-  statistics: Statistic[]
+  title: string;
+  statistics: Statistic[];
 }
 
-function StatisticsSection({ statistics }: StatisticsSectionProps) {
+function StatisticsSection({ title, statistics }: StatisticsSectionProps) {
   return (
-    <section className="stats" id="stats">
-      <div className="container stats-grid">
-        {statistics.map((statistic) => (
-          <StatisticCard
-            key={statistic.id}
-            value={statistic.value}
-            suffix={statistic.suffix}
-            label={statistic.label}
-          />
-        ))}
+    <section className="section section-stats" id="results">
+      <div className="container">
+        <h2 className="stats-title">{title}</h2>
+
+        <div className="grid stats-grid">
+          {statistics.map((statistic) => (
+            <StatisticCard key={statistic.id} value={statistic.value} label={statistic.label} />
+          ))}
+        </div>
       </div>
     </section>
-  )
+  );
 }
 
-export default StatisticsSection
+export default StatisticsSection;
