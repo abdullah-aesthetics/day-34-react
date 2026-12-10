@@ -1,4 +1,4 @@
-import type { Testimonial } from "../types.ts";
+import type { Testimonial } from "../types/landing.ts";
 import TestimonialCard from "./TestimonialCard.tsx";
 
 interface TestimonialsSectionProps {

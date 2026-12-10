@@ -1,6 +1,6 @@
 import { useState } from "react";
 import type { ChangeEvent, FormEvent } from "react";
-import type { ContactErrors, ContactValues, FieldName } from "../types.ts";
+import type { ContactErrors, ContactValues, FieldName } from "../types/landing.ts";
 import { validateContact } from "../utils/validation.ts";
 import FormField from "./FormField.tsx";
 

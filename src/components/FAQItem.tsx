@@ -1,4 +1,4 @@
-import type { Faq } from "../types.ts";
+import type { Faq } from "../types/landing.ts";
 
 interface FAQItemProps {
   faq: Faq;

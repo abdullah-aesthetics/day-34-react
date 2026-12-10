@@ -1,5 +1,5 @@
 import { useState } from "react";
-import type { Faq } from "../types.ts";
+import type { Faq } from "../types/landing.ts";
 import FAQItem from "./FAQItem.tsx";
 
 interface FAQAccordionProps {

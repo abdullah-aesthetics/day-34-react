@@ -1,4 +1,4 @@
-import type { ContactErrors, ContactValues } from "../types.ts";
+import type { ContactErrors, ContactValues } from "../types/landing.ts";
 
 // A reasonable email check: something@something.something (no spaces)
 export function isValidEmail(email: string): boolean {

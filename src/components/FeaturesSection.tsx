@@ -1,6 +1,6 @@
 import { useState } from "react";
 import type { ChangeEvent } from "react";
-import type { Feature, FeatureCategory, FeatureFilter } from "../types.ts";
+import type { Feature, FeatureCategory, FeatureFilter } from "../types/landing.ts";
 import CategoryFilter from "./CategoryFilter.tsx";
 import FeatureCard from "./FeatureCard.tsx";
 

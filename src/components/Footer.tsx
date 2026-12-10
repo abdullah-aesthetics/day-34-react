@@ -1,4 +1,4 @@
-import type { LinkGroup } from "../types.ts";
+import type { LinkGroup } from "../types/landing.ts";
 
 interface FooterProps {
   brandName: string;

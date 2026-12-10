@@ -1,5 +1,5 @@
 import { useEffect, useState } from "react";
-import type { NavLink } from "../types.ts";
+import type { NavLink } from "../types/landing.ts";
 
 interface NavbarProps {
   brandName: string;

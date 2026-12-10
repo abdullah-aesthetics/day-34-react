@@ -7,7 +7,7 @@ import type {
   NavLink,
   Statistic,
   Testimonial
-} from "../types.ts";
+} from "../types/landing.ts";
 
 // ---------- All the text of the landing page lives here ----------
 // Components receive this data through props, so changing a word here
@@ -20,9 +20,10 @@ export const tagline = "Uptime monitoring for teams that ship.";
 export const navLinks: NavLink[] = [
   { id: 1, label: "Features", href: "#features" },
   { id: 2, label: "Results", href: "#results" },
-  { id: 3, label: "Testimonials", href: "#testimonials" },
-  { id: 4, label: "FAQ", href: "#faq" },
-  { id: 5, label: "Contact", href: "#contact" }
+  { id: 3, label: "Insights", href: "#insights" },
+  { id: 4, label: "Testimonials", href: "#testimonials" },
+  { id: 5, label: "FAQ", href: "#faq" },
+  { id: 6, label: "Contact", href: "#contact" }
 ];
 
 // The call-to-action buttons now open the free trial window, so they only need a label.
@@ -124,6 +125,11 @@ export const statistics: Statistic[] = [
   { id: 4, value: "12", label: "Monitoring regions worldwide" }
 ];
 
+export const insightsSection = {
+  title: "Latest Insights",
+  intro: "Sample posts loaded live from the JSONPlaceholder API every time the page opens."
+};
+
 export const testimonialsSection = {
   title: "Teams sleep better with Beacon"
 };
@@ -178,8 +184,9 @@ export const footerLinkGroups: LinkGroup[] = [
     links: [
       { id: 1, label: "Features", href: "#features" },
       { id: 2, label: "Results", href: "#results" },
-      { id: 3, label: "Testimonials", href: "#testimonials" },
-      { id: 4, label: "FAQ", href: "#faq" }
+      { id: 3, label: "Insights", href: "#insights" },
+      { id: 4, label: "Testimonials", href: "#testimonials" },
+      { id: 5, label: "FAQ", href: "#faq" }
     ]
   },
   {

@@ -1,4 +1,4 @@
-import type { Monitor } from "../types.ts";
+import type { Monitor } from "../types/landing.ts";
 
 interface DashboardMockProps {
   monitors: Monitor[];

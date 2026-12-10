@@ -1,4 +1,4 @@
-import type { FeatureCategory } from "../types.ts";
+import type { FeatureCategory } from "../types/landing.ts";
 
 interface FeatureCardProps {
   title: string;

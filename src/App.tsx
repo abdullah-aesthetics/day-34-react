@@ -6,6 +6,7 @@ import FAQAccordion from "./components/FAQAccordion.tsx";
 import FeaturesSection from "./components/FeaturesSection.tsx";
 import Footer from "./components/Footer.tsx";
 import HeroSection from "./components/HeroSection.tsx";
+import LatestInsights from "./components/LatestInsights.tsx";
 import Navbar from "./components/Navbar.tsx";
 import StatisticsSection from "./components/StatisticsSection.tsx";
 import TestimonialsSection from "./components/TestimonialsSection.tsx";
@@ -20,6 +21,7 @@ import {
   featuresSection,
   footerLinkGroups,
   hero,
+  insightsSection,
   monitors,
   navCtaLabel,
   navLinks,
@@ -67,6 +69,7 @@ function App() {
           features={features}
         />
         <StatisticsSection title={statisticsSection.title} statistics={statistics} />
+        <LatestInsights title={insightsSection.title} intro={insightsSection.intro} />
         <TestimonialsSection title={testimonialsSection.title} testimonials={testimonials} />
         <FAQAccordion title={faqSection.title} intro={faqSection.intro} faqs={faqs} />
         <ContactSection title={contactSection.title} intro={contactSection.intro} />

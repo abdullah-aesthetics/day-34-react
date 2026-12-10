@@ -1,4 +1,4 @@
-import type { Statistic } from "../types.ts";
+import type { Statistic } from "../types/landing.ts";
 import StatisticCard from "./StatisticCard.tsx";
 
 interface StatisticsSectionProps {

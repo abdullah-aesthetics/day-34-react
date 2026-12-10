@@ -1,4 +1,4 @@
-import type { ButtonLink, Monitor } from "../types.ts";
+import type { ButtonLink, Monitor } from "../types/landing.ts";
 import DashboardMock from "./DashboardMock.tsx";
 
 interface HeroSectionProps {

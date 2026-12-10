@@ -1,4 +1,4 @@
-import type { FeatureCategory, FeatureFilter } from "../types.ts";
+import type { FeatureCategory, FeatureFilter } from "../types/landing.ts";
 
 interface CategoryFilterProps {
   categories: FeatureCategory[];
